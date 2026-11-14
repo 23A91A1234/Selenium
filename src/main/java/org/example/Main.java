@@ -21,7 +21,6 @@ public class Main {
         driver.findElement((By.name("roll_no"))).sendKeys("23A91A1234");
         Thread.sleep(4000);
         driver.findElement(By.name("password")).sendKeys("Bhavana#123");
-        driver.findElement(By.)
 //            driver.quit();
         }
 }
