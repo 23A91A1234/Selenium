@@ -3,6 +3,7 @@ import io.github.bonigarcia.wdm.WebDriverManager;
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
@@ -19,6 +20,7 @@ public class Main {
             JavascriptExecutor executor=(JavascriptExecutor) driver;
             executor.executeScript("window.scrollBy(0,200)");
         driver.findElement((By.name("roll_no"))).sendKeys("23A91A1234");
+        WebElement
         Thread.sleep(4000);
         driver.findElement(By.name("password")).sendKeys("Bhavana#123");
 //            driver.quit();
