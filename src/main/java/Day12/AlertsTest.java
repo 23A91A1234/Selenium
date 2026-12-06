@@ -1,4 +1,4 @@
-package mani;
+package Day12;
 
 import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
