@@ -16,7 +16,7 @@ public class MouseActions {
         WebElement desktop= driver.findElement(By.xpath("//*[@id=\"narbar-menu\"]/ul/li[1]/a"));
         WebElement mac= driver.findElement(By.xpath("//*[@id=\"narbar-menu\"]/ul/li[1]/div/div/ul/li[2]/a"));
         Actions action=new Actions(driver);
-        action.moveToElement(desktop).moveToElement(mac).build().perform();
+        action.moveToElement(desktop).moveToElement(mac).click().build().perform();
 
 
 
